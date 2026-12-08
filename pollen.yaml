@@ -1,5 +1,5 @@
 repos:
   - repo: https://github.com/flightwatching/wilco-ai-harness
-    revision: 79e13d455035ca7d1101d6905d8fc392ac7379b6  # v0.1.0
+    revision: 40d8877edaeb258f4cac59d786b5b00571a908ec  # v0.2.2
     paths:
       - path: skills
